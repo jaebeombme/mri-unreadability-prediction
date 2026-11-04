@@ -1,0 +1,20 @@
+checkpoints/*
+data/*
+incorrected_cases/
+analysis/
+notebooks/
+
+**/__pycache__/
+**/.DS_Store
+
+# Generated predictions, reports, logs, and model weights
+/outputs/
+*.pth
+*.pt
+*.ckpt
+
+# Notebook autosaves and local credentials
+.ipynb_checkpoints/
+.env
+.env.*
+!.env.example
