@@ -1,4 +1,4 @@
-# Metal Artifact Severity Prediction Model
+# Predicting MRI Unreadability from Radiographs of Metallic Implants
 
 ## Installation
 
